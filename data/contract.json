@@ -63,10 +63,6 @@
             "default": "1k",
             "description": "Output resolution."
           },
-          "enable_safety_checker": {
-            "type": "boolean",
-            "description": "Enable the safety checker."
-          },
           "callback_url": {
             "type": "string",
             "description": "Webhook URL for async notifications."
@@ -173,10 +169,6 @@
             "default": "1k",
             "description": "Output resolution."
           },
-          "enable_safety_checker": {
-            "type": "boolean",
-            "description": "Enable the safety checker."
-          },
           "callback_url": {
             "type": "string",
             "description": "Webhook URL for async notifications."
@@ -230,10 +222,6 @@
             ],
             "default": "1k",
             "description": "Output resolution."
-          },
-          "enable_safety_checker": {
-            "type": "boolean",
-            "description": "Enable the safety checker."
           },
           "callback_url": {
             "type": "string",
@@ -325,10 +313,6 @@
             ],
             "default": "1k",
             "description": "Output resolution."
-          },
-          "enable_safety_checker": {
-            "type": "boolean",
-            "description": "Enable the safety checker."
           },
           "callback_url": {
             "type": "string",
